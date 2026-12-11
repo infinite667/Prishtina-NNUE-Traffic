@@ -1,4 +1,4 @@
-# Prishtina NNUE Traffic
+<h1 align="center">Prishtina NNUE Traffic</h1>
 
 <div align="center">
 
