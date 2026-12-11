@@ -1,5 +1,7 @@
 # Prishtina NNUE Traffic
 
+> A real-time Prishtina traffic simulation with a map interface, live metrics, and experimental adaptive routing.
+
 This project runs a high-fidelity real-time traffic simulation over a large-scale road network for **Prishtina** (40,000+ nodes), overlaid with live traffic lights and autonomous vehicles.
 
 It features a cutting-edge **Hybrid AI System** that combines classical pathfinding with a **Neural Network (NNUE)** to learn and avoid traffic jams in real-time.
