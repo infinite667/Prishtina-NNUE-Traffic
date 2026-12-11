@@ -1,5 +1,36 @@
 # Prishtina NNUE Traffic
 
+<div align="center">
+
+![Language: Python](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square) ![Target: Web / Python](https://img.shields.io/badge/Target-Web%20%2F%20Python-2563EB?style=flat-square) ![Project: Traffic Simulation](https://img.shields.io/badge/Project-Traffic%20Simulation-5B6CFF?style=flat-square)
+
+*A real-time Prishtina traffic simulation with a map interface, live metrics, and experimental adaptive routing.*
+
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Some of the key Features](#some-of-the-key-features)
+  - [1. Smart Traffic AI (The "Dreamer") - In ongoing implementation](#1-smart-traffic-ai-the-dreamer-in-ongoing-implementation)
+  - [2. Intelligent Routing](#2-intelligent-routing)
+  - [3. Split Lane Logic](#3-split-lane-logic)
+  - [4. Interactive Frontend](#4-interactive-frontend)
+- [Architecture](#architecture)
+- [Installation & Run](#installation-run)
+  - [Prerequisites](#prerequisites)
+  - [1. Setup](#1-setup)
+  - [2. Run](#2-run)
+  - [3. Play](#3-play)
+- [Controls](#controls)
+- [Project Structure](#project-structure)
+- [Maintainer](#maintainer)
+
+---
+
 > A real-time Prishtina traffic simulation with a map interface, live metrics, and experimental adaptive routing.
 
 This project runs a high-fidelity real-time traffic simulation over a large-scale road network for **Prishtina** (40,000+ nodes), overlaid with live traffic lights and autonomous vehicles.
@@ -28,7 +59,7 @@ It features a cutting-edge **Hybrid AI System** that combines classical pathfind
 
 ---
 
-##  Architecture
+## Architecture
 
 - Python 3.11+ / FastAPI / WebSockets.
 
@@ -88,3 +119,7 @@ Open your browser to: **[http://localhost:9999](http://localhost:9999)**
 ---
 
 **Built with ❤️ for Prishtina from Murat Mehmeti.**
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
